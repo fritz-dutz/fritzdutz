@@ -21,7 +21,6 @@ const readingAndListening = [
 ];
 
 const standOuts = [
-  { name: "Change how you think by Kashvi", url: "https://substack.com/home/post/p-208243267", description: "" },
   { name: "Steam, Steel, and Infinite minds by Ivan Zhao", url: "https://x.com/ivanhzhao/status/2003192654545539400?s=46", description: "" },
   { name: "The Great Dating Overthink by Maalvika", url: "https://maalvika.substack.com/p/the-great-dating-overthink", description: "" },
   { name: "I don't care about your AI agent by Timon Ruban", url: "https://bimon.dev/blog/i-dont-care-about-your-ai-agent", description: "" },
@@ -32,9 +31,10 @@ const standOuts = [
   { name: "How to make something great by Ryo Lu", url: "https://ryolu.notion.site/how-to-make-something-great", description: "" },
   { name: "The end of the average user by Breno Frias", url: "https://www.linkedin.com/pulse/future-ui-end-average-user-breno-frias-k5rgc/", description: "" },
   { name: "Own Your Intelligence by Sonya Huang", url: "https://youtu.be/bMMv0bZzONg?si=ZTTPV7zdmM7sSq-x", description: "" },
+  { name: "Change who you are by controlling how you think by Kashvi Parekh", url: "https://substack.com/home/post/p-208243267", description: "", singleLine: true },
 ];
 
-const Section = ({ title, items }: { title: string; items: { name: string; url?: string; description: string }[] }) => (
+const Section = ({ title, items }: { title: string; items: { name: string; url?: string; description: string; singleLine?: boolean }[] }) => (
   <div className="mt-10">
         <p className="text-xs text-muted-foreground mb-2">{title}</p>
     <div className="border-t border-border pt-3">
@@ -43,7 +43,7 @@ const Section = ({ title, items }: { title: string; items: { name: string; url?:
           <li key={index} className="flex items-baseline gap-2">
             <span className="text-xs leading-none relative top-[-1px]">•</span>
             <div>
-              <span className="text-xs font-medium leading-snug">
+              <span className={`font-medium leading-snug ${item.singleLine ? "whitespace-nowrap text-[min(0.75rem,calc((100vw_-_4rem)_/_32))]" : "text-xs"}`}>
                 {item.url ? (
                   <a href={item.url} target="_blank" rel="noopener noreferrer" className="hover:opacity-70 transition-opacity">
                     {item.name}
