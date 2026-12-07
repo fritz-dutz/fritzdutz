@@ -31,7 +31,7 @@ const standOuts = [
   { name: "How to make something great by Ryo Lu", url: "https://ryolu.notion.site/how-to-make-something-great", description: "" },
   { name: "The end of the average user by Breno Frias", url: "https://www.linkedin.com/pulse/future-ui-end-average-user-breno-frias-k5rgc/", description: "" },
   { name: "Own Your Intelligence by Sonya Huang", url: "https://youtu.be/bMMv0bZzONg?si=ZTTPV7zdmM7sSq-x", description: "" },
-  { name: "Change who you are by controlling how you think by Kashvi Parekh", url: "https://substack.com/home/post/p-208243267", description: "", singleLine: true },
+  { name: "Your mind is programmable by Kashvi Parekh", url: "https://substack.com/home/post/p-208243267", description: "", singleLine: true },
 ];
 
 const Section = ({ title, items }: { title: string; items: { name: string; url?: string; description: string; singleLine?: boolean }[] }) => (
