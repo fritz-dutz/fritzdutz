@@ -21,6 +21,7 @@ const readingAndListening = [
 ];
 
 const standOuts = [
+  { name: "Change how you think by Kashvi", url: "https://substack.com/home/post/p-208243267", description: "" },
   { name: "Steam, Steel, and Infinite minds by Ivan Zhao", url: "https://x.com/ivanhzhao/status/2003192654545539400?s=46", description: "" },
   { name: "The Great Dating Overthink by Maalvika", url: "https://maalvika.substack.com/p/the-great-dating-overthink", description: "" },
   { name: "I don't care about your AI agent by Timon Ruban", url: "https://bimon.dev/blog/i-dont-care-about-your-ai-agent", description: "" },
