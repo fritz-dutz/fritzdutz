@@ -2,13 +2,13 @@ import { Link } from "react-router-dom";
 
 const peopleIAdmire = [
   { name: "Ivan Zhao", url: "https://ivanhzhao.notion.site/", description: "" },
-  { name: "Eileen Gu", url: "https://substack.com/home/post/p-208243267", description: "" },
   { name: "Anthony Bourdain", url: "https://www.youtube.com/watch?v=vPlPKlCzsrw", description: "" },
   { name: "Madeline Lawrence", url: "https://x.com/madelinelawren", description: "" },
   { name: "Andy Zingler", url: "https://www.instagram.com/andyzingler/", description: "" },
   { name: "Steph Ango", url: "https://stephango.com/", description: "" },
   { name: "Farza Majeed", url: "https://farza.com/", description: "" },
   { name: "Carl Pei", url: "https://x.com/getpeid", description: "" },
+  { name: "Eileen Gu", url: "https://substack.com/home/post/p-208243267", description: "" },
   { name: "Erik Magnussen", url: "https://erikmagnussen.com/designs/", description: "" },
   { name: "Ms Karen", url: "https://fritzd.substack.com/p/a-message-to-mskaren", description: "" },
 ];
