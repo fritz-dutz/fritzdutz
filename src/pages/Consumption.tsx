@@ -10,6 +10,7 @@ const peopleIAdmire = [
   { name: "Carl Pei", url: "https://x.com/getpeid", description: "" },
   { name: "Erik Magnussen", url: "https://erikmagnussen.com/designs/", description: "" },
   { name: "Ms Karen", url: "https://fritzd.substack.com/p/a-message-to-mskaren", description: "" },
+  { name: "Eileen Gu", url: "https://linktr.ee/eileengu", description: "" },
 ];
 
 const readingAndListening = [
